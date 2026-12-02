@@ -1,0 +1,88 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    line-height:1.6;
+}
+
+header{
+    background:#1b4332;
+    color:white;
+    padding:20px;
+}
+
+header h1{
+    text-align:center;
+}
+
+nav ul{
+    display:flex;
+    justify-content:center;
+    list-style:none;
+    margin-top:15px;
+}
+
+nav ul li{
+    margin:0 15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+}
+
+.hero{
+    text-align:center;
+    padding:80px;
+    background:#d8f3dc;
+}
+
+section{
+    padding:40px;
+}
+
+.producto{
+    margin-bottom:30px;
+}
+
+.producto img{
+    width:300px;
+    border-radius:10px;
+}
+
+#galeria img{
+    width:300px;
+    margin:10px;
+    border-radius:10px;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+    max-width:500px;
+}
+
+input,
+textarea{
+    margin:10px 0;
+    padding:10px;
+}
+
+button{
+    background:#2d6a4f;
+    color:white;
+    border:none;
+    padding:12px;
+    cursor:pointer;
+}
+
+footer{
+    background:#1b4332;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
